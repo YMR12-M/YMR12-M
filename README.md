@@ -7,7 +7,7 @@ I build practical, real-world products — a medication-care platform, a restaur
 
 <p align="center">
 <a href="https://protofilo-a2au.vercel.app"><b>Portfolio</b></a> ·
-<a href="mailto:younisexdmohamed077@gmail.com"><b>Email</b></a> ·
+<a href="mailto:younis.mohamed.ramadan12@gmail.com"><b>Email</b></a> ·
 <a href="https://github.com/YMR12-M?tab=repositories"><b>All repositories</b></a>
 </p>
 
@@ -54,7 +54,7 @@ I'm a full-stack developer from Egypt with a frontend-first mindset. I like owni
 - 🧱 **Production habits** — documented APIs and setup guides, SQL migrations, Docker, CI checks, and deployments on Vercel and Render.
 - 🛠️ **Day-to-day stack** — React, TypeScript, Node.js, Express and MySQL.
 
-📫 **Email:** younisexdmohamed077@gmail.com  
+📫 **Email:** younis.mohamed.ramadan12@gmail.com  
 📱 **Phone:** +20 122 227 2498
 
 ---
@@ -83,7 +83,7 @@ I'm a full-stack developer from Egypt with a frontend-first mindset. I like owni
 
 <p align="left">
 <a href="https://protofilo-a2au.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=flat-square&logo=vercel&logoColor=white" /></a>
-<a href="mailto:younisexdmohamed077@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="mailto:younis.mohamed.ramadan12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="tel:+201222272498"><img src="https://img.shields.io/badge/Phone-+20%20122%20227%202498-25D366?style=flat-square&logo=whatsapp&logoColor=white" /></a>
 <a href="https://tiktok.com/@younis.mohamed.ramadan"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" /></a>
 <a href="https://facebook.com/Younis.Mohamed.Ramdan"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
